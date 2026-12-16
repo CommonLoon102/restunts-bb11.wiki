@@ -3,7 +3,7 @@ Welcome to the restunts-bb11 wiki!
 ===Comparison of source ports===
 
 {| class="wikitable" style="width:100%"
-! Port
+!
 ! Chocolate Stunts
 ! Stunts HD
 ! Modern Stunts
@@ -14,7 +14,6 @@ Welcome to the restunts-bb11 wiki!
 ! Stunts Online
 ! Multiplayer Stunts
 ! Stunts Competition
-!
 |-
 | Version
 | BB 1.1
@@ -197,4 +196,3 @@ Leaderboard
 Leaderboard
 | Leaderboard
 |}
-

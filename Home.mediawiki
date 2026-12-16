@@ -3,7 +3,7 @@ Welcome to the restunts-bb11 wiki!
 ===Comparison of source ports===
 
 {| class="wikitable" style="width:100%"
-!
+! Port
 ! Chocolate Stunts
 ! Stunts HD
 ! Modern Stunts
@@ -196,5 +196,5 @@ Leaderboard
 | Minimap <br>
 Leaderboard
 | Leaderboard
-}
+|}
 

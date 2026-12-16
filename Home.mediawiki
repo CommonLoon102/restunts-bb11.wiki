@@ -94,6 +94,7 @@ Welcome to the restunts-bb11 wiki!
 | Enhanced GPU, Original
 | Original
 | Enhanced GPU, Original
+| Original
 | Enhanced GPU, Original
 | Enhanced GPU, Enhanced CPU, Original
 | Original
@@ -195,4 +196,5 @@ Leaderboard
 | Minimap <br>
 Leaderboard
 | Leaderboard
+}
 

@@ -33,14 +33,14 @@ Welcome to the restunts-bb11 wiki!
 | Yes
 | No
 | https://commonloon102.github.io/restunts-bb11/
-| Extended map editor<br>
-Multi-replay<br>
-Needle color mod<br>
-Race against a ghost<br>
-New AI opponent<br>
-Load cars from zips<br>
-Optionally fix original bugs<br>
-OWOOT<br>
+| Extended map editor,<br>
+Multi-replay,<br>
+Needle color mod,<br>
+Race against a ghost,<br>
+New AI opponent,<br>
+Load cars from zips,<br>
+Optionally fix original bugs,<br>
+OWOOT,<br>
 Amiga grass
 |-
 ! Stunts HD
@@ -57,7 +57,7 @@ Amiga grass
 | Yes
 | No
 | https://stunts-recomp.pages.dev/
-| Steering wheel support<br>
+| Steering wheel support,<br>
 Optional HD effects
 |-
 ! Modern Stunts
@@ -74,8 +74,8 @@ Optional HD effects
 | No
 | Split Screen
 | https://modernstunts.com/
-| Needle color mod<br>
-Plugin/mod system<br>
+| Needle color mod,<br>
+Plugin/mod system,<br>
 Minimap
 |-
 ! Restunts
@@ -156,7 +156,7 @@ Minimap
 | Yes
 | No
 | https://stunts-online.com/
-| OWOOT <br>
+| OWOOT,<br>
 Leaderboard
 |-
 ! Multiplayer Stunts
@@ -173,7 +173,7 @@ Leaderboard
 | No
 | Yes
 | https://dividuum.de/stunts/
-| Minimap <br>
+| Minimap,<br>
 Leaderboard
 |-
 ! Stunts Competition

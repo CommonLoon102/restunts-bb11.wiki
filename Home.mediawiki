@@ -4,174 +4,35 @@ Welcome to the restunts-bb11 wiki!
 
 {| class="wikitable" style="width:100%"
 !
+! Version
+! Replay Compatible
+! Source Available
+! Programming Language
+! Platforms
+! Music
+! Renderer
+! Custom Cars
+! Q for rewinding
+! Controller support
+! Touch screen support
+! Multiplayer
+! URL
+! Other features
+|-
 ! Chocolate Stunts
-! Stunts HD
-! Modern Stunts
-! Restunts
-! Stunts Recon
-! Stunts Engine
-! Playstunts
-! Stunts Online
-! Multiplayer Stunts
-! Stunts Competition
-|-
-| Version
 | BB 1.1
-| BB 1.1
-| BB 1.1
-| BB 1.1
-| BB 1.1
-| BB 1.1
-| MS 90&91
-| MS 90
-| ?
-| Any
-|-
-| Replay Compatible
 | Yes
 | Yes
-| Yes
-| No
-| ?
-| No
-| ?
-| ?
-| ?
-| ?
-|-
-| Source Available
-| Yes
-| Yes
-| Yes
-| Yes
-| Yes
-| Yes
-| Yes
-| No
-| No
-| Yes
-|-
-| Programming Language
 | C, C++, HolyC, JavaScript, Java
-| TypeScript
-| Godot 4.7
-| C
-| C
-| C
-| TypeScript
-| TypeScript
-| ?
-| JavaScript
-|-
-| Platforms
 | DOS, Windows, MacOS, Android, Browser, Linux, FreeBSD, OpenBSD, NetBSD, Haiku, Amiga, TempleOS
-| Windows, MacOS, Linux, Browser
-| Windows, MacOS, Linux
-| DOS
-| DOS, Windows
-| DOS, Windows, Linux
-| Online only (Browser)
-| Online only (Browser)
-| Online only (Browser)
-| Online only (Browser)
-|-
-| Music
 | MT-32, Ad Lib, Tandy, PC Speaker
-| MT-32, Ad Lib
-| MT-32, Ad Lib
-| Ad Lib, PC Speaker
-| Ad Lib, PC Speaker
-| Ad Lib
-| MT-32
-| Ad Lib, Tandy, PC Speaker
-| Ad Lib
-| Ad Lib, PC Speaker
-|-
-| Renderer
 | Enhanced CPU, Original
-| Enhanced GPU, Original
-| Enhanced GPU, Original
-| Original
-| Enhanced GPU, Original
-| Original
-| Enhanced GPU, Original
-| Enhanced GPU, Enhanced CPU, Original
-| Original
-| Original
-|-
-| Custom Cars
-| Yes
-| Yes
 | Yes
 | Yes
 | Yes
 | Yes
 | No
-| Limited
-| No
-| Yes
-|-
-| Q for rewinding
-| Yes
-| Yes
-| Yes
-| No
-| No
-| No
-| No
-| No
-| Yes
-| No
-|-
-| Controller support
-| Yes
-| Yes
-| Yes
-| No
-| No
-| No
-| No
-| Yes
-| No
-| No
-|-
-| Touch screen support
-| Yes
-| Yes
-| No
-| No
-| No
-| No
-| Yes
-| Yes
-| No
-| No
-|-
-| Multiplayer
-| No
-| No
-| Split Screen
-| No
-| No
-| No
-| No
-| No
-| Yes
-| No
-|-
-| URL
 | https://commonloon102.github.io/restunts-bb11/
-| https://stunts-recomp.pages.dev/
-| https://modernstunts.com/
-| https://wiki.stunts.hu/wiki/Restunts
-| https://github.com/missingno7/stunts_recon
-| https://github.com/murphy666/stuntsengine
-| https://playstunts.com/
-| https://stunts-online.com/
-| https://dividuum.de/stunts/
-| https://stunts.retro-rechner.de/
-|-
-| Other features
 | Extended map editor<br>
 Multi-replay<br>
 Needle color mod<br>
@@ -181,18 +42,153 @@ Load cars from zips<br>
 Optionally fix original bugs<br>
 OWOOT<br>
 Amiga grass
+|-
+! Stunts HD
+| BB 1.1
+| Yes
+| Yes
+| TypeScript
+| Windows, MacOS, Linux, Browser
+| MT-32, Ad Lib
+| Enhanced GPU, Original
+| Yes
+| Yes
+| Yes
+| Yes
+| No
+| https://stunts-recomp.pages.dev/
 | Steering wheel support<br>
 Optional HD effects
+|-
+! Modern Stunts
+| BB 1.1
+| Yes
+| Yes
+| Godot 4.7
+| Windows, MacOS, Linux
+| MT-32, Ad Lib
+| Enhanced GPU, Original
+| Yes
+| Yes
+| Yes
+| No
+| Split Screen
+| https://modernstunts.com/
 | Needle color mod<br>
 Plugin/mod system<br>
 Minimap
+|-
+! Restunts
+| BB 1.1
+| No
+| Yes
+| C
+| DOS
+| Ad Lib, PC Speaker
+| Original
+| Yes
+| No
+| No
+| No
+| No
+| https://wiki.stunts.hu/wiki/Restunts
 |
+|-
+! Stunts Recon
+| BB 1.1
+| ?
+| Yes
+| C
+| DOS, Windows
+| Ad Lib, PC Speaker
+| Enhanced GPU, Original
+| Yes
+| No
+| No
+| No
+| No
+| https://github.com/missingno7/stunts_recon
 |
+|-
+! Stunts Engine
+| BB 1.1
+| No
+| Yes
+| C
+| DOS, Windows, Linux
+| Ad Lib
+| Original
+| Yes
+| No
+| No
+| No
+| No
+| https://github.com/murphy666/stuntsengine
 |
+|-
+! Playstunts
+| MS 90&91
+| ?
+| Yes
+| TypeScript
+| Online only (Browser)
+| MT-32
+| Enhanced GPU, Original
+| No
+| No
+| No
+| Yes
+| No
+| https://playstunts.com/
 | Leaderboard
+|-
+! Stunts Online
+| MS 90
+| ?
+| No
+| TypeScript
+| Online only (Browser)
+| Ad Lib, Tandy, PC Speaker
+| Enhanced GPU, Enhanced CPU, Original
+| Limited
+| No
+| Yes
+| Yes
+| No
+| https://stunts-online.com/
 | OWOOT <br>
 Leaderboard
+|-
+! Multiplayer Stunts
+| ?
+| ?
+| No
+| ?
+| Online only (Browser)
+| Ad Lib
+| Original
+| No
+| Yes
+| No
+| No
+| Yes
+| https://dividuum.de/stunts/
 | Minimap <br>
 Leaderboard
+|-
+! Stunts Competition
+| Any
+| ?
+| Yes
+| JavaScript
+| Online only (Browser)
+| Ad Lib, PC Speaker
+| Original
+| Yes
+| No
+| No
+| No
+| No
+| https://stunts.retro-rechner.de/
 | Leaderboard
 |}
